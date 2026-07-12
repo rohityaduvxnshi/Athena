@@ -1,0 +1,16 @@
+# Athena UI theme — "bond paper / banknote viridian" (design notes in app/chat.py).
+# Native theming so Streamlit's own widgets adopt the palette; app/chat.py adds fonts + the spine.
+[theme]
+base = "light"
+primaryColor = "#1F5C46"              # banknote viridian — citations, spine, verified states
+backgroundColor = "#F0EFE9"           # cool archival bond paper (deliberately cooler than cream)
+secondaryBackgroundColor = "#E7E5DC"  # sidebar / panels
+textColor = "#191D1F"                 # engraving ink
+font = "serif"
+
+[server]
+port = 8765
+headless = true
+
+[browser]
+gatherUsageStats = false

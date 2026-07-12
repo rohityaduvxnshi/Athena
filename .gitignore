@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Secrets
+.env
+
+# Generated data (corpus, indexes, embeddings)
+data/
+
+# Eval outputs / caches
+eval/results/
+*.sqlite
+*.sqlite3
+.ragas_cache*
+.llm_cache*
+
+# HuggingFace / model caches if relocated into repo
+.hf_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

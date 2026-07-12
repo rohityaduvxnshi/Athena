@@ -1,0 +1,13 @@
+# Athena UI theme for the HF Space — same palette as .streamlit/config.toml, but
+# WITHOUT the [server] block: HF Spaces require Streamlit on port 8501 (a pinned
+# port here would make the Space unreachable).
+[theme]
+base = "light"
+primaryColor = "#1F5C46"              # banknote viridian — citations, spine, verified states
+backgroundColor = "#F0EFE9"           # archival bond paper
+secondaryBackgroundColor = "#E7E5DC"  # sidebar / panels
+textColor = "#191D1F"                 # engraving ink
+font = "serif"
+
+[browser]
+gatherUsageStats = false

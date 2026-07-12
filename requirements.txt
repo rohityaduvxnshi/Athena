@@ -1,0 +1,34 @@
+# Athena — Python dependencies (Windows / Python 3.12 / CPU-only)
+#
+# IMPORTANT: install CPU torch FIRST so FlagEmbedding doesn't pull a CUDA build:
+#   uv pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   uv pip install -r requirements.txt
+
+# Corpus acquisition + parsing
+edgartools
+langchain-text-splitters
+
+# Embeddings + reranker (BGE-M3 / bge-reranker-v2-m3)
+FlagEmbedding
+
+# Vector store
+chromadb
+
+# LLM (generation + eval judge) — free Gemini tier
+langchain
+langchain-core
+langchain-google-genai
+langchain-huggingface
+
+# Evaluation
+ragas==0.4.3
+
+# Config
+python-dotenv
+
+# UI (Phase 6)
+streamlit
+
+# --- added in later phases ---
+# langgraph        # Phase 5 (agentic loop) — already present via langchain dep
+# langchain-groq   # optional generation backend swap
